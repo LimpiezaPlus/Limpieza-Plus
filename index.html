@@ -5,11 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Limpieza+ | Servicios de limpieza en Rosario</title>
+    <title>LimpiezaPlus | Limpieza de edificios y consorcios en Rosario</title>
 
     <meta name="description"
           content="Limpieza+ ofrece servicios de limpieza y mantenimiento para edificios y consorcios en Rosario, planes personalizados, personal, herramientas y productos incluidos">
 
+    <link rel="canonical" href="https://limpiezaplus.github.io/Limpieza-Plus/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LimpiezaPlus | Limpieza integral de edificios en Rosario">
+    <meta property="og:description" content="Personal, herramientas y productos incluidos. Solicitá un presupuesto adaptado a tu consorcio.">
+    <meta property="og:url" content="https://limpiezaplus.github.io/Limpieza-Plus/">
+    <meta property="og:image" content="https://limpiezaplus.github.io/Limpieza-Plus/imagenes/portada-limpiezaplus.webp">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"LimpiezaPlus","url":"https://limpiezaplus.github.io/Limpieza-Plus/","telephone":"+54 9 341 282-8076","email":"limpiezaplus.rosario@gmail.com","areaServed":{"@type":"City","name":"Rosario"},"image":"https://limpiezaplus.github.io/Limpieza-Plus/imagenes/logo.png","sameAs":["https://www.instagram.com/limpiezaplusros/","https://www.facebook.com/1589661124220617"]}</script>
     <link rel="icon" type="image/png" href="imagenes/logo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,6 +26,8 @@
 
     <link rel="stylesheet" href="estilos.css">
 
+<style>.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-secondary{background:transparent;color:#102a43;border:2px solid #102a43;padding:13px 23px}.hero-secondary:hover{color:white}.hero-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:25px 8%;background:#102a43;color:white;font-weight:600;line-height:1.5}#proceso{padding:70px 8%;background:white}.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}.process-grid li{background:#f5f5f5;padding:24px;border-radius:12px}.process-grid strong{font-size:32px;color:#556b2f}.process-grid h3{color:#102a43}.process-grid p{line-height:1.6;color:#555}.process-cta{text-align:center;margin-top:20px}@media(max-width:900px){.hero-benefits,.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.hero-benefits,.process-grid{grid-template-columns:1fr}.hero-actions a{width:100%;text-align:center}}</style>
+<style> @media(max-width:480px){.inicio-imagen img{height:auto;aspect-ratio:1400/788;object-fit:cover}.contacto-titulo h2,.nosotros-texto h2{font-size:28px}.servicio:hover{transform:none}.hero-benefits{gap:12px}} .hero-actions a{max-width:100%}.servicio,.process-grid li{min-width:0;overflow-wrap:break-word} .analytics-actions button{min-height:44px} </style>
 </head>
 
 <body>
@@ -27,17 +36,19 @@
     <div class="barra-navegacion">
 
         <a href="#inicio" class="logo">
-            <img src="imagenes/logo.png" alt="Limpieza+">
+            <img src="imagenes/logo.png" alt="LimpiezaPlus, inicio" width="150" height="150">
         </a>
 
-        <button class="menu-boton" id="menu-boton" aria-label="Abrir menú">
+        <button class="menu-boton" id="menu-boton" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false" type="button">
             ☰
         </button>
 
         <nav id="menu">
             <a href="#inicio">Inicio</a>
             <a href="#servicios">Servicios</a>
+            <a href="#administraciones">Administraciones</a>
             <a href="#nosotros">Nosotros</a>
+            <a href="#empleo">Trabajá con nosotros</a>
             <a href="#contacto">Contacto</a>
         </nav>
 
@@ -53,24 +64,26 @@
 
                 <p class="subtitulo">SERVICIO DE LIMPIEZA PROFESIONAL EN ROSARIO</p>
 
-                <h2>Tu edificio limpio.<br>Todos los días.</h2>
+                <h1>Servicio integral de limpieza de edificios en Rosario</h1>
 
                 <p class="descripcion">
-                    Servicio de limpieza y mantenimiento para edificios, consorcios y espacios comunes.
+                    Tu edificio limpio. Un servicio integral para todos sus espacios comunes, con personal, herramientas y productos incluidos.
                 </p>
 
-                <a class="boton-presupuesto" href="#contacto">
+                <div class="hero-actions"><a class="boton-presupuesto" href="#contacto">
                     Solicitar presupuesto
-                </a>
+                </a><a class="boton-presupuesto hero-secondary" href="https://wa.me/5493412828076">Contactanos por WhatsApp</a></div>
 
             </div>
 
             <div class="inicio-imagen">
-                <img src="imagenes/portada.png" alt="Servicio de limpieza">
+                <img src="imagenes/portada-limpiezaplus.webp" alt="Ilustración de limpieza de espacios comunes de un edificio" width="1400" height="788" fetchpriority="high">
+                <p style="font-size:12px;color:#45554b;text-align:right;margin:6px 0">Imagen ilustrativa.</p>
             </div>
         </div>
     </section>
 
+    <section class="hero-benefits" aria-label="Nuestros diferenciales"><div>✓ Especialistas en edificios y consorcios</div><div>✓ Personal, herramientas y productos incluidos</div><div>✓ Planes personalizados</div><div>✓ Atención directa en Rosario</div></section>
     <section id="servicios">
         <div class="servicios-titulo">
             <p class="subtitulo">NUESTROS SERVICIOS</p>
@@ -93,10 +106,10 @@
             <div class="servicio">
                 <span class="servicio-icono">✨</span>
 
-                <h3>Limpieza profunda</h3>
+                <h3>Servicio integral</h3>
 
                 <p>
-                    Servicio intensivo para poner a punto y recuperar tus espacios.
+                    Organizamos la limpieza de todos los espacios comunes del edificio en un único servicio.
                 </p>
             </div>
 
@@ -149,14 +162,14 @@
                 <h3>Trato directo</h3>
 
                 <p>
-                    Atención personalizada, puntualidad y responsabilidad,
-                    con más de 8 años de experiencia en Rosario.
+                    Atención personalizada, puntualidad y responsabilidad en cada servicio.
                 </p>
             </div>
 
         </div>
     </section>
 
+    <section id="proceso"><div class="servicios-titulo"><p class="subtitulo">DE LA CONSULTA AL SERVICIO</p><h2>Cómo trabajamos</h2></div><ol class="process-grid"><li><strong>01</strong><h3>Contacto</h3><p>Recibimos tu consulta y conocemos las necesidades del consorcio.</p></li><li><strong>02</strong><h3>Evaluación</h3><p>Evaluamos el edificio y la frecuencia de limpieza necesaria.</p></li><li><strong>03</strong><h3>Presupuesto</h3><p>Preparamos una propuesta integral adaptada al edificio.</p></li><li><strong>04</strong><h3>Servicio</h3><p>Una vez acordada la propuesta, coordinamos el inicio de los trabajos.</p></li></ol><div class="process-cta"><a class="boton-presupuesto" href="#contacto">Solicitar presupuesto</a></div></section>
     <section id="nosotros">
 
         <div class="nosotros-contenido">
@@ -168,8 +181,8 @@
                 <h2>Limpieza profesional para tu edificio</h2>
 
                 <p class="nosotros-descripcion">
-                    Brindamos servicios de limpieza y mantenimiento
-                    para edificios y consorcios en Rosario.
+                    Contamos con una sólida trayectoria en la limpieza integral
+                    de edificios y consorcios en Rosario.
                     Nos ocupamos del personal, las herramientas y
                     los productos necesarios para realizar cada trabajo.
                 </p>
@@ -186,8 +199,8 @@
             <div class="nosotros-datos">
 
                 <div class="dato">
-                    <strong>+8</strong>
-                    <span>Años de experiencia</span>
+                    <strong>Integral</strong>
+                    <span>Limpieza de espacios comunes</span>
                 </div>
 
                 <div class="dato">
@@ -211,6 +224,16 @@
 
     </section>
 
+    <section id="preguntas">
+        <div class="servicios-titulo"><h2>Preguntas frecuentes</h2></div>
+        <div class="faq">
+            <details><summary>¿Qué incluye el servicio?</summary><p>Personal, herramientas y productos para la limpieza integral de los espacios comunes del edificio.</p></details>
+            <details><summary>¿Cómo se determina el presupuesto?</summary><p>Evaluamos las características del edificio, la frecuencia y la carga horaria necesarias para preparar una propuesta personalizada.</p></details>
+            <details><summary>¿Atienden oficinas y locales?</summary><p>Nuestra especialidad son los edificios y consorcios. Podemos evaluar otras solicitudes según sus características y nuestra disponibilidad.</p></details>
+            <details><summary>¿En qué zona trabajan?</summary><p>En Rosario, Santa Fe.</p></details>
+        </div>
+    </section>
+    <section id="empleo" style="padding:60px 8%;background:#dfe8e3"><div class="contacto-titulo"><p class="subtitulo">OPORTUNIDADES LABORALES</p><h2>Trabajá con nosotros</h2><p>¿Te interesa formar parte de LimpiezaPlus? Podés enviarnos una postulación espontánea para futuras oportunidades en Rosario. No implica una vacante disponible ni garantiza una contratación.</p><p>Incluí tu nombre, zona de residencia, experiencia en limpieza y disponibilidad horaria. No envíes DNI ni documentación sensible en esta primera instancia.</p><a class="boton-presupuesto" href="mailto:limpiezaplus.rosario@gmail.com?subject=Postulaci%C3%B3n%20laboral%20-%20LimpiezaPlus&amp;body=Nombre%3A%0AZona%20de%20residencia%3A%0ATel%C3%A9fono%3A%0AExperiencia%20en%20limpieza%3A%0ADisponibilidad%20horaria%3A">Enviar postulación por correo</a><p style="font-size:14px">Usaremos tus datos para evaluar posibles oportunidades laborales y contactarte al respecto. Podés solicitar su eliminación por correo.</p></div></section>
     <section id="contacto">
 
         <div class="contacto-titulo">
@@ -233,7 +256,7 @@
                 <label for="nombre">Nombre</label>
                 <input
                     type="text"
-                    id="nombre"
+                    id="nombre" maxlength="100" autocomplete="name"
                     placeholder="Tu nombre"
                     required
                 >
@@ -243,7 +266,7 @@
                 <label for="telefono">Teléfono</label>
                 <input
                     type="tel"
-                    id="telefono"
+                    id="telefono" maxlength="40" autocomplete="tel"
                     placeholder="Ej: 341 1234567"
                     required
                 >
@@ -256,6 +279,7 @@
                     <option value="Edificio">Edificio / Consorcio</option>
                     <option value="Oficina">Oficina</option>
                     <option value="Local">Local comercial</option>
+                    <option value="Otro">Otro (sujeto a evaluación)</option>
                 </select>
             </div>
 
@@ -267,7 +291,9 @@
                     <option value="1 vez por semana">1 vez por semana</option>
                     <option value="2 veces por semana">2 veces por semana</option>
                     <option value="3 veces por semana">3 veces por semana</option>
+                    <option value="4 veces por semana">4 veces por semana</option>
                     <option value="5 veces por semana">5 veces por semana</option>
+                    <option value="6 veces por semana">6 veces por semana</option>
                 </select>
             </div>
 
@@ -275,7 +301,7 @@
                 <label for="direccion">Dirección o barrio</label>
                 <input
                     type="text"
-                    id="direccion"
+                    id="direccion" maxlength="180"
                     placeholder="Ej: Córdoba 1200, centro"
                     required
                 >
@@ -285,7 +311,7 @@
                 <label for="pisos">Pisos o unidades <span>(opcional)</span></label>
                 <input
                     type="text"
-                    id="pisos"
+                    id="pisos" maxlength="100"
                     placeholder="Ej: 8 pisos, 24 unidades"
                 >
             </div>
@@ -294,14 +320,14 @@
                 <label for="mensaje">Contanos qué necesitás</label>
 
                 <textarea
-                    id="mensaje"
+                    id="mensaje" maxlength="1000"
                     rows="5"
                     placeholder="Ej: Edificio de 8 pisos con limpieza de espacios comunes..."
                 ></textarea>
             </div>
 
             <p class="nota-formulario">
-                Al enviar, se abre WhatsApp con tu consulta lista para mandarnos.
+                Usamos tus datos para responder y preparar tu presupuesto. Podés solicitar su eliminación por correo. Al continuar, se abre WhatsApp con tu consulta preparada. Vos decidís cuándo enviarla. También podés contactarnos por correo o teléfono.
             </p>
 
             <button type="submit" class="boton-enviar">
@@ -325,7 +351,7 @@
             <h3>Servicios</h3>
 
             <a href="#servicios">Limpieza de edificios</a>
-            <a href="#servicios">Limpieza profunda</a>
+            <a href="#servicios">Servicio integral</a>
             <a href="#servicios">Planes personalizados</a>
         </div>
 
@@ -333,15 +359,19 @@
             <h3>Contacto</h3>
 
             <p>Rosario, Santa Fe</p>
+            <a href="https://maps.app.goo.gl/iU3Pw2UX6PVNJuSK6" target="_blank" rel="noopener noreferrer">Encontranos en Google Maps</a>
             <a href="https://wa.me/5493412828076">WhatsApp: 341 282-8076</a>
             <a href="mailto:limpiezaplus.rosario@gmail.com">limpiezaplus.rosario@gmail.com</a>
             <a href="#contacto">Solicitar presupuesto</a>
+            <a href="tel:+543412828076">Llamar: 341 282-8076</a>
+            <a href="https://www.instagram.com/limpiezaplusros/">Instagram</a>
+            <a href="https://www.facebook.com/1589661124220617">Facebook</a>
         </div>
 
     </div>
 
     <div class="footer-inferior">
-        <p>© 2026 Limpieza+ · Todos los derechos reservados</p>
+        <p>© 2026 Limpieza+ · Todos los derechos reservados</p><p><button type="button" id="analytics-settings" class="analytics-settings">Preferencias de privacidad</button></p>
     </div>
 
 </footer>
@@ -350,6 +380,12 @@
     <span aria-hidden="true">💬</span> WhatsApp
 </a>
 
+<aside id="analytics-banner" class="analytics-banner" aria-label="Preferencias de estadísticas" hidden>
+    <p>¿Aceptás cookies opcionales de Google Analytics para medir visitas? No enviamos los datos de tus formularios a Analytics.</p>
+    <a href="https://policies.google.com/privacy?hl=es">Privacidad de Google</a>
+    <div class="analytics-actions"><button type="button" id="analytics-accept">Aceptar</button><button type="button" id="analytics-reject">Rechazar</button></div>
+</aside>
+<script src="analytics.js"></script>
 <script src="script.js"></script>
 
 </body>
