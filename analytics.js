@@ -16,7 +16,8 @@
             allow_google_signals: false,
             allow_ad_personalization_signals: false,
             page_location: location.origin + location.pathname,
-            page_referrer: ""
+            page_referrer: (() => { try { return document.referrer ? new URL(document.referrer).origin + "/" : ""; } catch { return ""; } })(),
+            cookie_path: "/Limpieza-Plus/"
         });
         const script = document.createElement("script");
         script.async = true;
@@ -53,7 +54,7 @@
         const href = a.getAttribute("href");
         if (href.startsWith("https://wa.me/")) window.lpTrack("whatsapp_click");
         else if (href.startsWith("tel:")) window.lpTrack("phone_click");
-        else if (href.startsWith("mailto:")) window.lpTrack("email_click");
+        else if (href.startsWith("mailto:")) window.lpTrack(a.closest("#empleo") ? "job_application_click" : "email_click");
     });
     if (choice === "yes") start();
     else if (choice !== "no") banner.hidden = false;
