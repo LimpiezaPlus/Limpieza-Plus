@@ -591,3 +591,10 @@ footer { padding-bottom: 80px; }
 @media (max-width: 900px) { .barra-navegacion { gap: 12px; } }
 @media (max-width: 768px) { .inicio-texto h1 { font-size: clamp(28px, 7vw, 36px); } .servicios-titulo h2 { font-size: 28px; } .dato { padding: 15px; overflow-wrap: anywhere; } .contacto-directo { overflow-wrap: anywhere; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .servicio { transition: none; } .servicio:hover { transform: none; } }
+
+.analytics-banner[hidden] { display: none; }
+.analytics-banner { position: fixed; bottom: 80px; left: 16px; right: 16px; max-width: 540px; z-index: 1100; background: white; color: #102a43; padding: 20px; border: 1px solid #556b2f; border-radius: 12px; box-shadow: 0 4px 20px #0003; max-height: 65vh; overflow: auto; }
+.analytics-banner p { margin-top: 0; line-height: 1.5; }
+.analytics-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.analytics-actions button { background: #102a43; color: white; padding: 12px; border: 0; border-radius: 6px; cursor: pointer; font: inherit; }
+.analytics-settings { background: transparent; color: inherit; border: 0; text-decoration: underline; cursor: pointer; font: inherit; }
