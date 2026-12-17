@@ -626,6 +626,7 @@ footer { padding-bottom: 80px; }
 .analytics-settings { background: transparent; color: inherit; border: 0; text-decoration: underline; cursor: pointer; font: inherit; }
 </style>
 
+<style>.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-secondary{background:transparent;color:#102a43;border:2px solid #102a43;padding:13px 23px}.hero-secondary:hover{color:white}.hero-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:25px 8%;background:#102a43;color:white;font-weight:600;line-height:1.5}#proceso{padding:70px 8%;background:white}.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}.process-grid li{background:#f5f5f5;padding:24px;border-radius:12px}.process-grid strong{font-size:32px;color:#556b2f}.process-grid h3{color:#102a43}.process-grid p{line-height:1.6;color:#555}.process-cta{text-align:center;margin-top:20px}@media(max-width:900px){.hero-benefits,.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.hero-benefits,.process-grid{grid-template-columns:1fr}.hero-actions a{width:100%;text-align:center}}</style>
 </head>
 
 <body><div style="background:#fff3cd;color:#493600;padding:12px;text-align:center;font-weight:bold">VISTA PREVIA 2.0 — Analytics desactivado; formulario de prueba sin envío.</div>
@@ -667,9 +668,9 @@ footer { padding-bottom: 80px; }
                     Tu edificio limpio. Un servicio integral para todos sus espacios comunes, con personal, herramientas y productos incluidos.
                 </p>
 
-                <a class="boton-presupuesto" href="#contacto">
+                <div class="hero-actions"><a class="boton-presupuesto" href="#contacto">
                     Solicitar presupuesto
-                </a>
+                </a><a class="boton-presupuesto hero-secondary" href="https://wa.me/5493412828076">Contactanos por WhatsApp</a></div>
 
             </div>
 
@@ -679,6 +680,7 @@ footer { padding-bottom: 80px; }
         </div>
     </section>
 
+    <section class="hero-benefits" aria-label="Nuestros diferenciales"><div>✓ 8 años de experiencia</div><div>✓ Personal, herramientas y productos incluidos</div><div>✓ Planes personalizados</div><div>✓ Atención directa en Rosario</div></section>
     <section id="servicios">
         <div class="servicios-titulo">
             <p class="subtitulo">NUESTROS SERVICIOS</p>
@@ -765,6 +767,7 @@ footer { padding-bottom: 80px; }
         </div>
     </section>
 
+    <section id="proceso"><div class="servicios-titulo"><p class="subtitulo">DE LA CONSULTA AL SERVICIO</p><h2>Cómo trabajamos</h2></div><ol class="process-grid"><li><strong>01</strong><h3>Contacto</h3><p>Recibimos tu consulta y conocemos las necesidades del consorcio.</p></li><li><strong>02</strong><h3>Evaluación</h3><p>Evaluamos el edificio y la frecuencia de limpieza necesaria.</p></li><li><strong>03</strong><h3>Presupuesto</h3><p>Preparamos una propuesta integral adaptada al edificio.</p></li><li><strong>04</strong><h3>Servicio</h3><p>Una vez acordada la propuesta, coordinamos el inicio de los trabajos.</p></li></ol><div class="process-cta"><a class="boton-presupuesto" href="#contacto">Solicitar presupuesto</a></div></section>
     <section id="nosotros">
 
         <div class="nosotros-contenido">
