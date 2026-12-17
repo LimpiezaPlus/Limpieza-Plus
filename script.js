@@ -35,6 +35,7 @@ formulario.addEventListener("submit", function (event) {
     const urlWhatsApp =
         `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(lineas.join("\n"))}`;
 
+    if (typeof window.lpTrack === "function") window.lpTrack("quote_request");
     window.open(urlWhatsApp, "_blank", "noopener,noreferrer");
 
 });
