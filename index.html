@@ -256,7 +256,7 @@
                 <label for="nombre">Nombre</label>
                 <input
                     type="text"
-                    id="nombre" autocomplete="name"
+                    id="nombre" maxlength="100" autocomplete="name"
                     placeholder="Tu nombre"
                     required
                 >
@@ -266,7 +266,7 @@
                 <label for="telefono">Teléfono</label>
                 <input
                     type="tel"
-                    id="telefono" autocomplete="tel"
+                    id="telefono" maxlength="40" autocomplete="tel"
                     placeholder="Ej: 341 1234567"
                     required
                 >
@@ -301,7 +301,7 @@
                 <label for="direccion">Dirección o barrio</label>
                 <input
                     type="text"
-                    id="direccion"
+                    id="direccion" maxlength="180"
                     placeholder="Ej: Córdoba 1200, centro"
                     required
                 >
@@ -311,7 +311,7 @@
                 <label for="pisos">Pisos o unidades <span>(opcional)</span></label>
                 <input
                     type="text"
-                    id="pisos"
+                    id="pisos" maxlength="100"
                     placeholder="Ej: 8 pisos, 24 unidades"
                 >
             </div>
@@ -320,14 +320,14 @@
                 <label for="mensaje">Contanos qué necesitás</label>
 
                 <textarea
-                    id="mensaje"
+                    id="mensaje" maxlength="1000"
                     rows="5"
                     placeholder="Ej: Edificio de 8 pisos con limpieza de espacios comunes..."
                 ></textarea>
             </div>
 
             <p class="nota-formulario">
-                Al continuar, se abre WhatsApp con tu consulta preparada. Vos decidís cuándo enviarla. También podés contactarnos por correo o teléfono.
+                Usamos tus datos para responder y preparar tu presupuesto. Podés solicitar su eliminación por correo. Al continuar, se abre WhatsApp con tu consulta preparada. Vos decidís cuándo enviarla. También podés contactarnos por correo o teléfono.
             </p>
 
             <button type="submit" class="boton-enviar">
@@ -381,9 +381,9 @@
 </a>
 
 <aside id="analytics-banner" class="analytics-banner" aria-label="Preferencias de estadísticas" hidden>
-    <p>Usamos Google Analytics de forma opcional para medir visitas y mejorar nuestro sitio. Si aceptás, Google podrá utilizar cookies de estadísticas. No enviamos los datos de tu formulario a Analytics.</p>
+    <p>¿Aceptás cookies opcionales de Google Analytics para medir visitas? No enviamos los datos de tus formularios a Analytics.</p>
     <a href="https://policies.google.com/privacy?hl=es">Privacidad de Google</a>
-    <div class="analytics-actions"><button type="button" id="analytics-accept">Aceptar estadísticas</button><button type="button" id="analytics-reject">Rechazar estadísticas</button></div>
+    <div class="analytics-actions"><button type="button" id="analytics-accept">Aceptar</button><button type="button" id="analytics-reject">Rechazar</button></div>
 </aside>
 <script src="analytics.js"></script>
 <script src="script.js"></script>
