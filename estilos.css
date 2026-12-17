@@ -598,3 +598,8 @@ footer { padding-bottom: 80px; }
 .analytics-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
 .analytics-actions button { background: #102a43; color: white; padding: 12px; border: 0; border-radius: 6px; cursor: pointer; font: inherit; }
 .analytics-settings { background: transparent; color: inherit; border: 0; text-decoration: underline; cursor: pointer; font: inherit; }
+
+.analytics-banner { padding: 12px 16px; font-size: 14px; }
+.analytics-banner p { margin: 0 0 6px; }
+.analytics-actions { margin-top: 8px; }
+.analytics-actions button { flex: 1; min-height: 44px; padding: 8px 12px; }
