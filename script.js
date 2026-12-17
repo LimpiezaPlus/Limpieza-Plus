@@ -35,7 +35,7 @@ formulario.addEventListener("submit", function (event) {
     const urlWhatsApp =
         `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(lineas.join("\n"))}`;
 
-    window.open(urlWhatsApp, "_blank");
+    window.open(urlWhatsApp, "_blank", "noopener,noreferrer");
 
 });
 
@@ -52,4 +52,23 @@ botonMenu.addEventListener("click", function () {
         botonMenu.textContent = "☰";
     }
 
+});
+
+function cerrarMenu() {
+    menu.classList.remove("menu-abierto");
+    botonMenu.textContent = "☰";
+    botonMenu.setAttribute("aria-expanded", "false");
+    botonMenu.setAttribute("aria-label", "Abrir menú");
+}
+botonMenu.addEventListener("click", () => {
+    const abierto = menu.classList.contains("menu-abierto");
+    botonMenu.setAttribute("aria-expanded", String(abierto));
+    botonMenu.setAttribute("aria-label", abierto ? "Cerrar menú" : "Abrir menú");
+});
+menu.querySelectorAll("a").forEach(enlace => enlace.addEventListener("click", cerrarMenu));
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && menu.classList.contains("menu-abierto")) {
+        cerrarMenu();
+        botonMenu.focus();
+    }
 });
