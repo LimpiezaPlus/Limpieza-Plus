@@ -14,6 +14,7 @@ formulario.addEventListener("submit", function (event) {
     const pisos = document.getElementById("pisos").value.trim();
     const mensaje = document.getElementById("mensaje").value.trim();
 
+    if (!nombre || !telefono || !direccion) { alert("Completá nombre, teléfono y dirección o barrio."); return; }
     const lineas = [
         "Hola, quiero solicitar un presupuesto de Limpieza+.",
         "",
