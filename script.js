@@ -1,44 +1,58 @@
 const numeroWhatsApp = "5493412828076";
-
 const formulario = document.getElementById("formulario-presupuesto");
+const selectorServicio = document.getElementById("tipo");
+const serviciosCotizados = {
+    consorcio: "Limpieza integral de consorcio",
+    obra: "Limpieza de final de obra",
+    mudanza: "Limpieza para mudanza"
+};
+function mostrarCamposDelServicio() {
+    const grupo = selectorServicio.value === "consorcio" ? "building" : "once";
+    formulario.querySelectorAll("[data-case]").forEach(campo => {
+        campo.hidden = campo.dataset.case !== grupo;
+    });
+}
+selectorServicio.addEventListener("change", mostrarCamposDelServicio);
+document.querySelectorAll("a[data-servicio]").forEach(enlace => {
+    enlace.addEventListener("click", () => {
+        selectorServicio.value = enlace.dataset.servicio;
+        mostrarCamposDelServicio();
+    });
+});
+window.addEventListener("pageshow", mostrarCamposDelServicio);
+mostrarCamposDelServicio();
 
-formulario.addEventListener("submit", function (event) {
-
+formulario.addEventListener("submit", event => {
     event.preventDefault();
-
-    const nombre = document.getElementById("nombre").value.trim();
-    const telefono = document.getElementById("telefono").value.trim();
-    const tipo = document.getElementById("tipo").value;
-    const frecuencia = document.getElementById("frecuencia").value;
-    const direccion = document.getElementById("direccion").value.trim();
-    const pisos = document.getElementById("pisos").value.trim();
-    const mensaje = document.getElementById("mensaje").value.trim();
-
-    if (!nombre || !telefono || !direccion) { alert("Completá nombre, teléfono y dirección o barrio."); return; }
+    const valor = id => document.getElementById(id).value.trim();
+    const nombre = valor("nombre"), telefono = valor("telefono"), direccion = valor("direccion");
+    const servicio = selectorServicio.value;
+    if (!nombre || !telefono || !direccion || !Object.hasOwn(serviciosCotizados, servicio)) {
+        alert("Completá nombre, teléfono, dirección o barrio, y elegí un servicio.");
+        return;
+    }
     const lineas = [
-        "Hola, quiero solicitar un presupuesto de Limpieza+.",
+        "Hola, quisiera pedir un presupuesto.",
         "",
         `Nombre: ${nombre}`,
         `Teléfono: ${telefono}`,
-        `Tipo de lugar: ${tipo}`,
-        `Frecuencia: ${frecuencia}`,
+        `Servicio: ${serviciosCotizados[servicio]}`,
         `Dirección o barrio: ${direccion}`
     ];
-
-    if (pisos) {
-        lineas.push(`Pisos o unidades: ${pisos}`);
+    if (servicio === "consorcio") {
+        lineas.push(`Frecuencia: ${valor("frecuencia")}`);
+        if (valor("pisos")) lineas.push(`Pisos o unidades: ${valor("pisos")}`);
+    } else {
+        if (valor("superficie")) lineas.push(`Superficie aproximada: ${valor("superficie")}`);
+        if (valor("fecha")) {
+            const [anio, mes, dia] = valor("fecha").split("-");
+            lineas.push(`Fecha estimada: ${dia}/${mes}/${anio}`);
+        }
     }
-
-    if (mensaje) {
-        lineas.push(`Detalles: ${mensaje}`);
-    }
-
-    const urlWhatsApp =
-        `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(lineas.join("\n"))}`;
-
+    if (valor("mensaje")) lineas.push(`Detalles: ${valor("mensaje")}`);
+    const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(lineas.join("\n"))}`;
     if (typeof window.lpTrack === "function") window.lpTrack("quote_request");
-    window.open(urlWhatsApp, "_blank", "noopener,noreferrer");
-
+    window.open(url, "_blank", "noopener,noreferrer");
 });
 
 const botonMenu = document.getElementById("menu-boton");
@@ -74,3 +88,4 @@ document.addEventListener("keydown", event => {
         botonMenu.focus();
     }
 });
+

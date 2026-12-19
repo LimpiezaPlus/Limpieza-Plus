@@ -53,6 +53,7 @@
         if (!a) return;
         const href = a.getAttribute("href");
         if (a.dataset.event === "job_application_click") window.lpTrack("job_application_click");
+        else if (a.dataset.event === "email_click") window.lpTrack("email_click");
         else if (href.startsWith("https://wa.me/")) window.lpTrack("whatsapp_click");
         else if (href.startsWith("tel:")) window.lpTrack("phone_click");
         else if (href.startsWith("mailto:")) window.lpTrack(a.closest("#empleo") ? "job_application_click" : "email_click");
@@ -60,3 +61,4 @@
     if (choice === "yes") start();
     else if (choice !== "no") banner.hidden = false;
 })();
+

@@ -636,6 +636,14 @@ footer { padding-bottom: 80px; }
 
 <style>.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-secondary{background:transparent;color:#102a43;border:2px solid #102a43;padding:13px 23px}.hero-secondary:hover{color:white}.hero-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:25px 8%;background:#102a43;color:white;font-weight:600;line-height:1.5}#proceso{padding:70px 8%;background:white}.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}.process-grid li{background:#f5f5f5;padding:24px;border-radius:12px}.process-grid strong{font-size:32px;color:#556b2f}.process-grid h3{color:#102a43}.process-grid p{line-height:1.6;color:#555}.process-cta{text-align:center;margin-top:20px}@media(max-width:900px){.hero-benefits,.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.hero-benefits,.process-grid{grid-template-columns:1fr}.hero-actions a{width:100%;text-align:center}}</style>
 <style> @media(max-width:480px){.inicio-imagen img{height:auto;aspect-ratio:1400/788;object-fit:cover}.contacto-titulo h2,.nosotros-texto h2{font-size:28px}.servicio:hover{transform:none}.hero-benefits{gap:12px}} .hero-actions a{max-width:100%}.servicio,.process-grid li{min-width:0;overflow-wrap:break-word} .analytics-actions button{min-height:44px} </style>
+<style>
+#contacto .quote-choices{max-width:790px;margin:22px auto 28px;background:#fff;padding:20px 24px;border:1px solid #cad7ce;border-radius:14px}
+.quote-row{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}.quote-link{display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;border-radius:8px;min-height:45px;background:#102a43;color:#fff;text-decoration:none;font-weight:700}
+.quote-link.alt{background:#fff;color:#102a43;border:1px solid #102a43}.quote-choices p{margin:12px 0 0;line-height:1.5;text-align:center;overflow-wrap:anywhere}
+fieldset[hidden],.campo[hidden]{display:none!important}
+#formulario-presupuesto .nota-formulario{grid-column:1/-1}.service-choice a{color:#36551e;font-weight:700}.service-choice{display:flex;flex-direction:column}.service-choice a{margin-top:12px;align-self:center}.service-choice.primary{border:1px solid #8e9e7e}
+@media(max-width:520px){.quote-row{display:grid;grid-template-columns:1fr}.quote-link{width:100%}.quote-choices{padding:16px!important}}
+</style>
 </head>
 
 <body>
@@ -692,47 +700,7 @@ footer { padding-bottom: 80px; }
     </section>
 
     <section class="hero-benefits" aria-label="Nuestros diferenciales"><div>✓ Especialistas en edificios y consorcios</div><div>✓ Personal, herramientas y productos incluidos</div><div>✓ Planes personalizados</div><div>✓ Atención directa en Rosario</div></section>
-    <section id="servicios">
-        <div class="servicios-titulo">
-            <p class="subtitulo">NUESTROS SERVICIOS</p>
-            <h2>Soluciones de limpieza para cada necesidad</h2>
-        </div>
-
-        <div class="servicio-contenedor">
-
-            <div class="servicio">
-                <span class="servicio-icono">🏢</span>
-
-                <h3>Limpieza de edificios</h3>
-
-                <p>
-                    Mantenimiento periódico de espacios comunes
-                    para edificios y consorcios.
-                </p>
-            </div>
-
-            <div class="servicio">
-                <span class="servicio-icono">✨</span>
-
-                <h3>Servicio integral</h3>
-
-                <p>
-                    Organizamos la limpieza de todos los espacios comunes del edificio en un único servicio.
-                </p>
-            </div>
-
-            <div class="servicio">
-                <span class="servicio-icono">📋</span>
-
-                <h3>Planes personalizados</h3>
-
-                <p>
-                    Adaptamos la frecuencia y la carga horaria según las necesidades de cada edificio.
-                </p>
-            </div>
-
-        </div>
-    </section>
+    <section id="servicios"><div class="servicios-titulo"><p class="subtitulo">NUESTROS SERVICIOS</p><h2>Limpieza para edificios, obras y mudanzas</h2></div><div class="servicio-contenedor"><div class="servicio service-choice primary"><span class="servicio-icono" aria-hidden="true">🏢</span><h3>Limpieza integral de consorcios</h3><p>Limpiamos todos los espacios comunes en un solo servicio. Incluimos personal, herramientas y productos, con frecuencia adaptada a cada edificio.</p><a href="#contacto" data-servicio="consorcio">Consultar por un consorcio</a></div><div class="servicio service-choice"><span class="servicio-icono" aria-hidden="true">🧹</span><h3>Limpieza de final de obra</h3><p>Limpieza previa a la entrega. Evaluamos la superficie, el estado de la obra y la fecha para definir el alcance.</p><a href="#contacto" data-servicio="obra">Consultar por final de obra</a></div><div class="servicio service-choice"><span class="servicio-icono" aria-hidden="true">📦</span><h3>Limpieza para mudanzas</h3><p>Limpieza de departamentos antes o después de una mudanza en Rosario. Consultanos con la zona, el tamaño aproximado y la fecha.</p><a href="#contacto" data-servicio="mudanza">Consultar por una mudanza</a></div></div></section>
 
     <section id="administraciones">
         <div class="servicios-titulo">
@@ -842,23 +810,7 @@ footer { padding-bottom: 80px; }
         </div>
     </section>
     <section id="empleo" style="padding:60px 8%;background:#dfe8e3"><div class="contacto-titulo"><p class="subtitulo">OPORTUNIDADES LABORALES</p><h2>Trabajá con nosotros</h2><p>¿Te interesa formar parte de LimpiezaPlus? Podés enviarnos una postulación espontánea para futuras oportunidades en Rosario. No implica una vacante disponible ni garantiza una contratación.</p><p>Incluí tu nombre, zona de residencia, experiencia en limpieza y disponibilidad horaria. No envíes DNI ni documentación sensible en esta primera instancia.</p><a class="boton-presupuesto" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=limpiezaplus.rosario%40gmail.com&amp;su=Postulaci%C3%B3n%20laboral%20-%20LimpiezaPlus&amp;body=Nombre%3A%0AZona%20de%20residencia%3A%0ATel%C3%A9fono%3A%0AExperiencia%20en%20limpieza%3A%0ADisponibilidad%20horaria%3A" target="_blank" rel="noopener noreferrer" data-event="job_application_click">Enviar postulación desde Gmail</a><p>¿Usás otro correo? <a href="mailto:limpiezaplus.rosario@gmail.com?subject=Postulaci%C3%B3n%20laboral%20-%20LimpiezaPlus">Abrir tu aplicación de correo</a> o escribinos directamente a <strong>limpiezaplus.rosario@gmail.com</strong>.</p><p style="font-size:14px">Usaremos tus datos para evaluar posibles oportunidades laborales y contactarte al respecto. Podés solicitar su eliminación por correo.</p></div></section>
-    <section id="contacto">
-
-        <div class="contacto-titulo">
-            <p class="subtitulo">CONTACTO</p>
-            <h2>Solicitá tu presupuesto</h2>
-            <p>
-                Contanos qué necesitás y prepararemos una propuesta
-                adaptada a tu edificio.
-            </p>
-            <p class="contacto-directo">
-                ¿Preferís escribirnos directo? WhatsApp:
-                <a href="https://wa.me/5493412828076">341 282-8076</a>
-                · Correo: <a href="mailto:limpiezaplus.rosario@gmail.com">limpiezaplus.rosario@gmail.com</a>
-            </p>
-        </div>
-
-        <form id="formulario-presupuesto">
+    <section id="contacto"><div class="contacto-titulo"><p class="subtitulo">CONTACTO</p><h2>Solicitá tu presupuesto</h2><p>Contanos qué servicio necesitás y dónde. Evaluamos el trabajo y preparamos una propuesta a medida.</p><div class="quote-choices"><div class="quote-row"><a class="quote-link" href="tel:+543412828076">Llamar al 341 282-8076</a><a class="quote-link" data-event="email_click" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=limpiezaplus.rosario%40gmail.com&amp;su=Presupuesto%20de%20limpieza%20en%20Rosario&amp;body=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0D%0A%0D%0AServicio%20(consorcio%20%2F%20final%20de%20obra%20%2F%20mudanza)%3A%0D%0ABarrio%20o%20direcci%C3%B3n%3A%0D%0A%0D%0ASi%20es%20un%20consorcio%3A%20cantidad%20de%20pisos%20y%20frecuencia%20estimada.%0D%0ASi%20es%20final%20de%20obra%20o%20mudanza%3A%20superficie%20aproximada%20y%20fecha%20estimada.%0D%0A%0D%0AGracias." target="_blank" rel="noopener noreferrer">Pedir presupuesto en Gmail</a><a class="quote-link alt" href="mailto:limpiezaplus.rosario@gmail.com?subject=Presupuesto%20de%20limpieza%20en%20Rosario&amp;body=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0D%0A%0D%0AServicio%20(consorcio%20%2F%20final%20de%20obra%20%2F%20mudanza)%3A%0D%0ABarrio%20o%20direcci%C3%B3n%3A%0D%0A%0D%0ASi%20es%20un%20consorcio%3A%20cantidad%20de%20pisos%20y%20frecuencia%20estimada.%0D%0ASi%20es%20final%20de%20obra%20o%20mudanza%3A%20superficie%20aproximada%20y%20fecha%20estimada.%0D%0A%0D%0AGracias.">Usar otra app de correo</a></div><p>También podés copiar nuestro correo: <strong>limpiezaplus.rosario@gmail.com</strong></p></div></div><form id="formulario-presupuesto">
 
             <div class="campo">
                 <label for="nombre">Nombre</label>
@@ -881,18 +833,12 @@ footer { padding-bottom: 80px; }
             </div>
 
             <div class="campo">
-                <label for="tipo">Tipo de lugar</label>
+                <label for="tipo">¿Qué servicio necesitás?</label>
 
-                <select id="tipo">
-                    <option value="Edificio">Edificio / Consorcio</option>
-                    <option value="Oficina">Oficina</option>
-                    <option value="Local">Local comercial</option>
-                    <option value="Otro">Otro (sujeto a evaluación)</option>
-                </select>
+                <select id="tipo"><option value="consorcio">Limpieza integral de consorcio</option><option value="obra">Limpieza de final de obra</option><option value="mudanza">Limpieza para mudanza</option></select>
             </div>
 
-            <div class="campo">
-                <label for="frecuencia">Frecuencia</label>
+            <div class="campo" data-case="building"><label for="frecuencia">Frecuencia</label>
 
                 <select id="frecuencia">
                     <option value="A definir">A definir</option>
@@ -915,8 +861,7 @@ footer { padding-bottom: 80px; }
                 >
             </div>
 
-            <div class="campo">
-                <label for="pisos">Pisos o unidades <span>(opcional)</span></label>
+            <div class="campo" data-case="building"><label for="pisos">Pisos o unidades <span>(opcional)</span></label>
                 <input
                     type="text"
                     id="pisos" maxlength="100"
@@ -924,8 +869,7 @@ footer { padding-bottom: 80px; }
                 >
             </div>
 
-            <div class="campo campo-completo">
-                <label for="mensaje">Contanos qué necesitás</label>
+            <div class="campo" data-case="once" hidden><label for="superficie">Superficie aproximada (opcional)</label><input id="superficie" type="text" placeholder="Ej: 65 m²" maxlength="70"></div><div class="campo" data-case="once" hidden><label for="fecha">Fecha estimada (opcional)</label><input id="fecha" type="date"></div><div class="campo campo-completo"><label for="mensaje">Contanos qué necesitás</label>
 
                 <textarea
                     id="mensaje" maxlength="1000"
@@ -934,13 +878,7 @@ footer { padding-bottom: 80px; }
                 ></textarea>
             </div>
 
-            <p class="nota-formulario">
-                Usamos tus datos para responder y preparar tu presupuesto. Podés solicitar su eliminación por correo. Al continuar, se abre WhatsApp con tu consulta preparada. Vos decidís cuándo enviarla. También podés contactarnos por correo o teléfono.
-            </p>
-
-            <button type="submit" class="boton-enviar">
-                Solicitar presupuesto
-            </button>
+            <p class="nota-formulario">Usamos tus datos para responder y preparar tu presupuesto. Podés solicitar su eliminación por correo. Al continuar se abre WhatsApp con un borrador; no se envía hasta que vos confirmes.</p><button type="submit" class="boton-enviar">Abrir WhatsApp con mi consulta</button>
 
         </form>
 
@@ -959,8 +897,8 @@ footer { padding-bottom: 80px; }
             <h3>Servicios</h3>
 
             <a href="#servicios">Limpieza de edificios</a>
-            <a href="#servicios">Servicio integral</a>
-            <a href="#servicios">Planes personalizados</a>
+            <a href="#contacto" data-servicio="obra">Final de obra</a>
+            <a href="#contacto" data-servicio="mudanza">Limpieza para mudanzas</a>
         </div>
 
         <div class="footer-columna">
@@ -993,9 +931,10 @@ footer { padding-bottom: 80px; }
     <a href="https://policies.google.com/privacy?hl=es">Privacidad de Google</a>
     <div class="analytics-actions"><button type="button" id="analytics-accept">Aceptar</button><button type="button" id="analytics-reject">Rechazar</button></div>
 </aside>
-<script src="analytics.js"></script>
-<script src="script.js"></script>
+<script src="analytics.js?v=contacto-20261219"></script>
+<script src="script.js?v=presupuesto-20261219"></script>
 
 </body>
 
 </html>
+
